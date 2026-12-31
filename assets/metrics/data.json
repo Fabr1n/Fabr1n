@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T06:52:33.732Z",
+  "updated": "2026-12-31T19:59:16.725Z",
   "scope": "Public data only. Languages exclude forks. Events are a sample of at most 300.",
   "repositories": 7,
   "stars": 1,
@@ -17,11 +17,10 @@
     "Portugol": 2038,
     "TypeScript": 5889
   },
-  "eventCount": 2,
+  "eventCount": 1,
   "eventTypes": {
-    "PublicEvent": 1,
-    "PushEvent": 1
+    "PublicEvent": 1
   },
-  "oldest": "2026-11-28",
+  "oldest": "2026-12-14",
   "latest": "2026-12-14"
 }
